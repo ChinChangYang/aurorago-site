@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # 極光圍棋隱私政策
 
-生效日：2026-10-07
+生效日：2026-11-27
 
 **極光圍棋不收集任何資料。** 沒有帳號、沒有伺服器；app 只經 Apple 的 App Store 與 Game Center 連網，不連到任何我們的伺服器。
 
@@ -29,8 +29,12 @@ app 只把下面這些檔案寫在它自己的資料夾（Application Support/Au
 ## Game Center
 
 你若在裝置上登入了 Game Center，app 會把取得的證書回報為 Game Center 成就，並在第一次詢問證書名字時預先填入你的 Game Center
-名字——寫不寫、寫什麼由你決定，存在上面的 `certificates.json`。成就由 Apple 的 Game Center 處理，依 Apple 的隱私權政策：
+暱稱——寫不寫、寫什麼由你決定，存在上面的 `certificates.json`。成就由 Apple 的 Game Center 處理，依 Apple 的隱私權政策：
 https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照樣取得證書與寫上名字。
+
+合作模式是你和 Game Center 好友同隊對電腦下一盤。這一盤的著手、還沒落下的幽靈棋子、你的 Game Center 暱稱與級位、
+這一盤的分析，經 Apple 的 Game Center 在你和隊友的裝置之間傳送，不經我們的伺服器（我們沒有伺服器），我們讀不到。
+邀請誰由你在 Game Center 的邀請畫面上選；app 不讀你的好友名單。
 
 ## 沒有的東西
 
@@ -44,7 +48,7 @@ https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照�
 
 # AuroraGo Privacy Policy
 
-Effective: 2026-10-07
+Effective: 2026-11-27
 
 **AuroraGo collects no data.** There is no account and no server; the app goes online only through
 Apple's App Store and Game Center, never to a server of ours.
@@ -72,10 +76,16 @@ https://www.apple.com/legal/privacy/.
 ## Game Center
 
 If you are signed in to Game Center on the device, the app reports the certificates you earn as Game
-Center achievements, and fills in your Game Center name the first time it asks for the name to write on
+Center achievements, and fills in your Game Center nickname the first time it asks for the name to write on
 your certificates — whether and what to write is yours, kept in `certificates.json` above. Achievements
 are handled by Apple's Game Center under Apple's privacy policy: https://www.apple.com/legal/privacy/.
 We cannot read them. Without Game Center you earn the certificates and write your name all the same.
+
+Co-op mode (合作模式) is one game against the computer, played as a team with your Game Center friends. The
+game's moves, the ghost stones not yet played, your Game Center nickname and rung, and the game's analysis pass
+between your device and your teammates' through Apple's Game Center — not through a server of ours (we have none) —
+and we cannot read them. Whom to invite is yours to pick on Game Center's own invitation sheet; the app does not
+read your friends list.
 
 ## What there is none of
 
