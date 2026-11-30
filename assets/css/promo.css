@@ -56,14 +56,14 @@
 .pair .phone { width: 47%; max-width: 250px; }
 .pair .low { margin-top: 56px; }
 .tablet { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid rgba(230, 233, 242, 0.14); box-shadow: 0 30px 100px rgba(0, 0, 0, 0.55); }
-/* The iPad beside the phone's widgets, one height: each takes its picture's ratio of the row. */
-.desk { display: flex; align-items: center; gap: 18px; }
-.desk .tablet { flex: 2048 1 0; min-width: 0; aspect-ratio: 2048 / 1536; }
-.desk .phone { flex: 706.56 1 0; min-width: 0; max-width: none; aspect-ratio: 690 / 1500; }
 /* The six themes in a row; narrower, three over three. A phone's share counts its border, and
    is a pixel short of it, or rounding wraps the row. */
 .themes { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
 .themes .phone { box-sizing: border-box; width: calc((100% - 5 * 18px) / 6 - 1px); max-width: none; border-radius: 24px; }
+/* The home screens, a widget's kind each: three in a row, on the phone one under another. */
+.homes { display: flex; justify-content: center; gap: 40px; }
+.homes figure { margin: 0; flex: 1 1 0; min-width: 0; max-width: 320px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.homes figcaption { font-family: var(--sans); font-size: 15px; letter-spacing: 0.08em; color: var(--sub); }
 
 /* The ladder's three figures. */
 .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 4px 0; }
@@ -169,9 +169,8 @@
   .figures dt { flex: none; width: 1.6em; font-size: 28px; }
   .themes { gap: 12px; }
   .themes .phone { width: calc((100% - 2 * 12px) / 3 - 1px); border-radius: 16px; }
-  .desk { flex-direction: column; }
-  .desk .tablet, .desk .phone { flex: none; }
-  .desk .phone { max-width: 200px; }
+  .homes { flex-direction: column; align-items: center; gap: 36px; }
+  .homes figure { flex: none; width: 100%; max-width: 260px; }
   .scrolls { padding: 28px 10px 0; gap: 8px; }
   .scrolls figcaption { font-size: 12px; letter-spacing: 0.04em; }
   .specs { padding: 24px 20px; }
