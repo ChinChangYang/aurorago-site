@@ -5,19 +5,25 @@ permalink: /privacy/
 
 # 極光圍棋隱私政策
 
-生效日：2026-11-27
+生效日：2026-12-12
 
 **極光圍棋不收集任何資料。** 沒有帳號、沒有伺服器；app 只經 Apple 的 App Store 與 Game Center 連網，不連到任何我們的伺服器。
 
 ## 存在你裝置上的東西
 
-app 只把下面這些檔案寫在它自己的資料夾（Application Support/AuroraGo）裡，只有這台裝置與它的系統備份
+app 把下面這些檔案寫在它自己的資料夾（Application Support/AuroraGo）裡，只有這台裝置與它的系統備份
 （iCloud 備份或電腦備份）會有它們，我們讀不到：
 
 - 級位進度（`progress.json`）與外觀設定（`appearance.json`）；
-- 證書（`certificates.json`）：每張證書發出的日子，與你寫在證書上的名字；
+- 證書（`certificates.json`）：每張證書發出的日子、你寫在證書上的名字，與這台裝置上次登入的 Game Center 玩家代碼（重設證書時用來清除那位玩家的成就）；
 - 每一盤的棋譜與引擎分析（`record.json`、`record.sgf`、`analysis.json`），包括解說的文字；
 - 引擎的診斷記錄（`engine.log`），只有執行時間與溫度狀態這類數字。
+
+小工具要用的檔案另外存在 app 與它的小工具共用的資料夾（App Group），同樣只在這台裝置與它的系統備份裡，我們讀不到：
+
+- 畫好的圖：對局、最大失著與證書（證書上有你寫的名字），連同每張圖的底色、給「旁白」讀的文字，與點下去要打開的地方；
+- app 目前的主題與已發出的證書是哪幾張；
+- 你放的小工具的內容、主題與尺寸，與系統上次要它的圖的時間。
 
 刪除 app 就刪除以上全部；備份裡的副本依備份自己的規則保留與刪除。
 
@@ -48,21 +54,31 @@ https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照�
 
 # AuroraGo Privacy Policy
 
-Effective: 2026-11-27
+Effective: 2026-12-12
 
 **AuroraGo collects no data.** There is no account and no server; the app goes online only through
 Apple's App Store and Game Center, never to a server of ours.
 
 ## What stays on your device
 
-The app writes only these files, in its own folder (Application Support/AuroraGo). Only this device and
+The app writes these files in its own folder (Application Support/AuroraGo). Only this device and
 its system backups (iCloud Backup or a computer backup) have them; we cannot read them:
 
 - your ladder progress (`progress.json`) and appearance settings (`appearance.json`);
-- your certificates (`certificates.json`): the day each was issued and the name you wrote on them;
+- your certificates (`certificates.json`): the day each was issued, the name you wrote on them, and the
+  Game Center player identifier last signed in on the device (a certificate reset clears that player's
+  achievements);
 - each game's record and engine analysis (`record.json`, `record.sgf`, `analysis.json`), including the
   explanation text;
 - the engine's diagnostic log (`engine.log`): timings and thermal state, nothing else.
+
+The files its widgets need are kept apart, in the folder the app shares with them (its App Group), likewise only
+on this device and in its system backups; we cannot read them:
+
+- the drawn pictures: the game, the largest mistake and the certificates (a certificate bears the name you wrote),
+  with each picture's ground colour, the words VoiceOver reads for it, and what a tap on it opens;
+- the app's current theme, and which certificates have been issued;
+- the content, theme and size of each widget you placed, and when the system last asked for its picture.
 
 Deleting the app deletes all of it; copies in a backup follow the backup's own rules.
 
