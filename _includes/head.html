@@ -7,6 +7,10 @@
 {%- else %}
     {% seo %}
 {%- endif %}
+{%- if page.layout == 'promo' %}
+    <link rel="alternate" hreflang="zh-Hant" href="{{ '/promo/' | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ '/promo/en/' | absolute_url }}">
+{%- endif %}
     <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
