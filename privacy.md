@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # 極光圍棋隱私政策
 
-生效日：2026-12-13
+生效日：2026-12-21
 
 **極光圍棋不收集任何資料。** 沒有帳號、沒有伺服器；app 只連到 Apple：App Store、Apple 代管的語音資料，與 Game Center，不連到任何我們的伺服器。
 
@@ -23,9 +23,9 @@ app 把下面這些檔案寫在它自己的資料夾（Application Support/Auror
 
 小工具要用的檔案另外存在 app 與它的小工具共用的資料夾（App Group），同樣只在這台裝置與它的系統備份裡，我們讀不到：
 
-- 畫好的圖：對局、最大失著與證書（證書上有你寫的名字），連同每張圖的底色、給「旁白」讀的文字，與點下去要打開的地方；
-- app 目前的主題與已發出的證書是哪幾張；
-- 你放的小工具的內容、主題與尺寸，與系統上次要它的圖的時間。
+- 畫好的圖：對局、最大失著與證書（證書上有你寫的名字），連同每張圖的底色、給「旁白」讀的文字和它的語言，與點下去要打開的地方；
+- app 目前的主題、app 的語言，與已發出的證書是哪幾張；
+- 你放的小工具的內容、主題與尺寸，系統給各尺寸的實際大小，與系統上次要它的圖的時間。
 
 鏡這個主題會讀裝置的傾斜角度，讓背景跟著動；app 不儲存也不傳送它。
 
@@ -38,7 +38,12 @@ app 把下面這些檔案寫在它自己的資料夾（Application Support/Auror
 
 ## 語音資料
 
-自動解說的語音在你的裝置上合成，解說的文字不會為此送出裝置。合成要用的語音資料由 Apple 代管：裝置能合成語音、「語音」音量不是 0 時，app 從 Apple 下載它。
+自動解說的語音，中文與英文各有一種；不論哪一種，解說的文字都不會為此送出裝置：
+
+- 中文的語音在你的裝置上合成，合成要用的語音資料要下載；裝置不能合成語音時，app 不下載它，解說只有文字；
+- 英文的語音是事先產生好的聲音檔，要下載，app 只在你的裝置上播放它們。
+
+語音資料由 Apple 代管。「語音」音量不是 0 時，app 從 Apple 下載目前使用的語言的那一種；換了語言，才下載另一種，已經下載的那一種留在裝置上。
 
 ## Game Center
 
@@ -60,12 +65,12 @@ https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照�
 
 ---
 
-# AuroraGo Privacy Policy
+# Aurora Go Privacy Policy
 
-Effective: 2026-12-13
+Effective: 2026-12-21
 
-**AuroraGo collects no data.** There is no account and no server; the app goes online only to Apple — the App Store, the
-voice data Apple hosts, and Game Center — never to a server of ours.
+**Aurora Go collects no data.** There is no account and no server; the app goes online only to Apple — the App Store,
+the voice data Apple hosts, and Game Center — never to a server of ours.
 
 ## What stays on your device
 
@@ -91,9 +96,11 @@ The files its widgets need are kept apart, in the folder the app shares with the
 on this device and in its system backups; we cannot read them:
 
 - the drawn pictures: the game, the largest mistake and the certificates (a certificate bears the name you wrote),
-  with each picture's ground colour, the words VoiceOver reads for it, and what a tap on it opens;
-- the app's current theme, and which certificates have been issued;
-- the content, theme and size of each widget you placed, and when the system last asked for its picture.
+  with each picture's ground colour, the words VoiceOver reads for it, the language they are written in, and what a
+  tap on it opens;
+- the app's current theme, the app's language, and which certificates have been issued;
+- the content, theme and size of each widget you placed, the dimensions the system gives each size, and when the
+  system last asked for its picture.
 
 The 鏡 (Mirror) theme reads how the device is tilted, to move its background; the app neither stores nor sends it.
 
@@ -109,14 +116,21 @@ https://www.apple.com/legal/privacy/.
 
 ## Voice data
 
-The auto-explanation's voice is synthesized on your device; the explanation text is not sent off it for that. The voice
-data it needs is hosted by Apple: on a device that can synthesize the voice, and while the 語音 (voice) level is above 0,
-the app downloads it from Apple.
+The auto-explanation has one voice for Chinese and one for English; with either, the explanation text is not sent off
+your device for it:
+
+- the Chinese voice is synthesised on your device, from voice data that is downloaded; where the device cannot
+  synthesise it, the app does not download the data and the explanation is in writing only;
+- the English voice is sound files made in advance, which are downloaded; the app only plays them on your device.
+
+The voice data is hosted by Apple. While the Voice level is above 0, the app downloads from Apple the voice of the
+language in use; the other is downloaded only once you change the language, and the one already downloaded stays on the
+device.
 
 ## Game Center
 
 If you are signed in to Game Center on the device, the app reports the certificates you earn as Game Center
-achievements, reads back the achievements you already have in AuroraGo to restore your certificates, and fills in your
+achievements, reads back the achievements you already have in Aurora Go to restore your certificates, and fills in your
 Game Center nickname the first time it asks for the name to write on your certificates — whether and what to write is
 yours, kept in `certificates.json` above. Achievements are handled by Apple's Game Center under Apple's privacy policy:
 https://www.apple.com/legal/privacy/. We cannot read them. Without Game Center you earn the certificates and write your
