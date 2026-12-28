@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # 極光圍棋隱私政策
 
-生效日：2026-12-21
+生效日：2026-12-28
 
 **極光圍棋不收集任何資料。** 沒有帳號、沒有伺服器；app 只連到 Apple：App Store、Apple 代管的語音資料，與 Game Center，不連到任何我們的伺服器。
 
@@ -67,7 +67,7 @@ https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照�
 
 # Aurora Go Privacy Policy
 
-Effective: 2026-12-21
+Effective: 2026-12-28
 
 **Aurora Go collects no data.** There is no account and no server; the app goes online only to Apple — the App Store,
 the voice data Apple hosts, and Game Center — never to a server of ours.
