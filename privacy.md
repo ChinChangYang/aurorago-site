@@ -65,6 +65,8 @@ https://www.apple.com/legal/privacy/。我們讀不到它們。不登入也照�
 
 ---
 
+<div lang="en" markdown="1">
+
 # Aurora Go Privacy Policy
 
 Effective: 2026-12-28
@@ -102,14 +104,14 @@ on this device and in its system backups; we cannot read them:
 - the content, theme and size of each widget you placed, the dimensions the system gives each size, and when the
   system last asked for its picture.
 
-The 鏡 (Mirror) theme reads how the device is tilted, to move its background; the app neither stores nor sends it.
+The <span lang="zh-Hant">鏡</span> (Mirror) theme reads how the device is tilted, to move its background; the app neither stores nor sends it.
 
 Deleting the app deletes all of it; copies in a backup follow the backup's own rules, and the co-op games' records and
 analysis on your teammates' devices are not deleted with it.
 
 ## In-app purchase
 
-Rung choice (自選級位) is a one-time in-app purchase. Payment, receipts, refunds and Family Sharing are
+Rung choice (<span lang="zh-Hant">自選級位</span>) is a one-time in-app purchase. Payment, receipts, refunds and Family Sharing are
 handled entirely by Apple's App Store; the app only asks the App Store whether this Apple Account owns
 the purchase. Apple's handling of that data is governed by Apple's privacy policy:
 https://www.apple.com/legal/privacy/.
@@ -127,7 +129,7 @@ The voice data is hosted by Apple. While the Voice level is above 0, the app dow
 language in use; the other is downloaded only once you change the language, and the one already downloaded stays on the
 device.
 
-## Game Center
+## Game Center {#game-center-1}
 
 If you are signed in to Game Center on the device, the app reports the certificates you earn as Game Center
 achievements, reads back the achievements you already have in Aurora Go to restore your certificates, and fills in your
@@ -136,7 +138,7 @@ yours, kept in `certificates.json` above. Achievements are handled by Apple's Ga
 https://www.apple.com/legal/privacy/. We cannot read them. Without Game Center you earn the certificates and write your
 name all the same.
 
-Co-op mode (合作模式) is one game against the computer, played as a team with your Game Center friends. The
+Co-op mode (<span lang="zh-Hant">合作模式</span>) is one game against the computer, played as a team with your Game Center friends. The
 game's moves, the ghost stones not yet played, your Game Center nickname and rung, and the game's analysis pass
 between your device and your teammates' through Apple's Game Center — not through a server of ours (we have none) —
 and we cannot read them. The record (with everyone's nickname and rung) and the analysis are kept on each player's
@@ -152,3 +154,5 @@ and it collects data from no one.
 
 If this policy changes, this page and its effective date are updated. Questions:
 bolster_rotary_0x@icloud.com.
+
+</div>

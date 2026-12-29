@@ -98,6 +98,13 @@ a { color: var(--cyan); text-decoration: none; }
 /* The site's three pages — 介紹, 支援, 隱私政策 — at the head's right, the page one is on in ink. */
 .sitenav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; font-family: var(--sans); font-size: 15px; letter-spacing: 0.08em; line-height: 1.2; }
 .sitenav a { padding: 10px 14px; border-radius: 999px; }
+@media (min-width: 761px) {
+  .masthead .sitenav { flex: none; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .masthead .sitenav { gap: 2px; }
+  .masthead .sitenav a { padding: 10px; }
+}
 .sitenav a[aria-current="page"] { color: var(--ink); }
 .sitenav a:hover, .sitenav a:focus-visible {
   box-shadow: 0 0 0 1.5px var(--cyan), 0 0 8px rgba(111, 227, 198, 0.4);
