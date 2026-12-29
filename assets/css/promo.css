@@ -179,3 +179,6 @@
   .foot { margin-top: 88px; flex-direction: column; align-items: flex-start; }
   .foot .sitenav { margin: 0 0 0 -14px; }
 }
+@media (max-width: 360px) {
+  .promo .stone:lang(en) { padding: 0 20px; letter-spacing: 0.06em; }
+}

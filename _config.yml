@@ -3,6 +3,8 @@ description: 看極光下圍棋聽解說一直連勝欣賞證書不再是夢想
 url: "https://chinchangyang.github.io"
 baseurl: "/aurorago-site"
 lang: zh-Hant
+kramdown:
+  smart_quotes: apos,apos,quot,quot
 plugins:
   - jekyll-seo-tag
 defaults:
